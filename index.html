@@ -1,0 +1,186 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeLab | Laboratorio de ejercicios</title>
+
+    <!-- Archivo CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<div class="layout">
+
+    <aside class="sidebar">
+
+        <div class="brand">
+            <div class="logo">&lt;/&gt;</div>
+            <div>
+                <strong>CodeLab</strong>
+                <small>Laboratorio de ejercicios</small>
+            </div>
+        </div>
+
+        <div class="navlabel">ESPACIO DE TRABAJO</div>
+
+        <nav class="nav">
+            <button class="active" data-filter="Todos">
+                <span class="ico">▦</span>
+                Todos los ejercicios
+            </button>
+
+            <button data-filter="Condicionales">
+                <span class="ico">◇</span>
+                Condicionales
+            </button>
+
+            <button data-filter="Ciclos">
+                <span class="ico">↻</span>
+                Ciclos y contadores
+            </button>
+
+            <button data-filter="Matemática">
+                <span class="ico">∑</span>
+                Matemática
+            </button>
+
+            <button data-filter="Procesos">
+                <span class="ico">▤</span>
+                Procesos y cálculos
+            </button>
+        </nav>
+
+        <div class="sidefoot">
+            Programación · Aplicaciones en consola<br>
+            Versión web interactiva
+        </div>
+
+    </aside>
+
+    <main class="main">
+
+        <header class="topbar">
+            <div>
+                <div class="crumb">
+                    Inicio / <span id="crumb">Todos los ejercicios</span>
+                </div>
+                <h1>Panel de ejercicios</h1>
+            </div>
+
+            <span class="pill">● Aplicación lista</span>
+        </header>
+
+        <section class="welcome">
+            <div>
+                <h2>Aprende programando.</h2>
+                <p>
+                    Selecciona un ejercicio, introduce los datos
+                    solicitados y ejecuta el algoritmo. Cada solución
+                    está organizada para que puedas practicar.
+                </p>
+            </div>
+            <div class="mark">⌘</div>
+        </section>
+
+        <section class="stats">
+
+            <div class="stat">
+                <span>Ejercicios disponibles</span>
+                <strong>30</strong>
+            </div>
+
+            <div class="stat">
+                <span>Lenguaje de ejecución</span>
+                <strong>JavaScript</strong>
+            </div>
+
+            <div class="stat">
+                <span>Estado del laboratorio</span>
+                <strong style="color:var(--green)">Operativo</strong>
+            </div>
+
+        </section>
+
+        <div class="sectionhead">
+            <h3>Biblioteca de ejercicios</h3>
+            <small id="count">30 ejercicios</small>
+        </div>
+
+        <div class="toolbar">
+
+            <div class="search">
+                <span>⌕</span>
+                <input
+                    id="search"
+                    placeholder="Buscar por número o descripción..."
+                >
+            </div>
+
+            <select class="selectcat" id="category">
+                <option>Todos</option>
+                <option>Condicionales</option>
+                <option>Ciclos</option>
+                <option>Matemática</option>
+                <option>Procesos</option>
+            </select>
+
+        </div>
+
+        <div class="exercise-grid" id="grid"></div>
+
+        <div class="workspace" id="workspace">
+
+            <section class="card">
+
+                <h3 id="formTitle">Ejecutar ejercicio</h3>
+
+                <p class="sub" id="formDesc">
+                    Selecciona un ejercicio de la biblioteca para comenzar.
+                </p>
+
+                <div id="formArea" class="empty">
+                    <b>Elige un ejercicio</b>
+                    Los campos de entrada aparecerán aquí.
+                </div>
+
+            </section>
+
+            <section class="card">
+
+                <h3>Resultado de ejecución</h3>
+
+                <p class="sub">
+                    La salida del algoritmo aparecerá en esta sección.
+                </p>
+
+                <div class="result" id="result">
+                    <span class="placeholder">
+                        Esperando ejecución...
+                        Selecciona un ejercicio e introduce los datos requeridos.
+                    </span>
+                </div>
+
+                <div class="note">
+                    Los cálculos se realizan localmente en tu navegador.
+                </div>
+
+            </section>
+
+        </div>
+
+        <div class="footer">
+            CodeLab · Laboratorio académico de programación
+        </div>
+
+    </main>
+
+</div>
+
+<!-- Archivo JavaScript -->
+<script src="script.js"></script>
+
+</body>
+</html>
